@@ -9,8 +9,8 @@ outras partes **reajam** a esses avisos.<br><br>
 
 ## Sumário <br> <br>
 
-* [[1 - Visão Geral]] — O que é o framework e para que serve <br>
-* [[2 - Arquitetura]] — Como ele funciona por dentro <br>
+* [[Visão Geral]] — O que é o framework e para que serve <br>
+* [[Arquitetura]] — Como ele funciona por dentro <br>
 
 
 
