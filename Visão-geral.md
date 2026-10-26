@@ -1,2 +1,0 @@
-amem
-[[voltar | Home ]]
