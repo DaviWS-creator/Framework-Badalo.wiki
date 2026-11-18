@@ -88,3 +88,4 @@ Abra o navegador em `http://localhost:8000/exemplos/` e, se a página carregar s
 | `Address already in use` | A porta 8000 está ocupada | Troque por outra: `php -S localhost:8080` |
 
 ⬅️ Anterior: [Arquitetura](https://github.com/DaviWS-creator/Framework-Badalo/wiki/Arquitetura)
+➡️ Próxima página: Tutorial Prático
