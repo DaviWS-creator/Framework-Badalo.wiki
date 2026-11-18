@@ -87,5 +87,4 @@ Abra o navegador em `http://localhost:8000/exemplos/` e, se a página carregar s
 | `Unknown database 'badalo'` | O banco não foi criado | Refaça o Passo 2 |
 | `Address already in use` | A porta 8000 está ocupada | Troque por outra: `php -S localhost:8080` |
 
-➡️ Próxima página: Tutorial Prático
 ⬅️ Anterior: [Arquitetura](https://github.com/DaviWS-creator/Framework-Badalo/wiki/Arquitetura)
