@@ -1,2 +1,3 @@
 [[Home]] <br>
-[[Visão geral]]
+[[Visão geral]]<br>
+[[Arquitetura]]
