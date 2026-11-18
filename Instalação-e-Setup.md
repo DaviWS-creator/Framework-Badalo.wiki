@@ -27,7 +27,7 @@ cd Framework-Badalo
 
 ### Passo 2: Crie o banco de dados
 
-O Badalo usa o MySQL para guardar o **histórico** dos eventos e a **fila**. Abra o phpMyAdmin (`http://localhost/phpmyadmin`), vá na aba **SQL** e execute:
+O Badalo usa o MySQL para guardar o **histórico** dos eventos e a **fila**. haverá um arquivo sql que vc pode executar ou, Abra o phpMyAdmin (`http://localhost/phpmyadmin`), vá na aba **SQL** e execute:
 
 ```sql
 CREATE DATABASE badalo CHARACTER SET utf8mb4;
